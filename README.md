@@ -7,6 +7,7 @@ Prepared by: Mathiha Amreen M U
 Platform: Google BigQuery
 Language: SQL
 Project Type: Data Analysis
+Status: Completed
 
 ⸻
 
