@@ -65,7 +65,7 @@ Payment Analysis
 16. Analyse month-on-month orders based on different payment types.
 17. Analyse the number of orders based on payment instalments.
 
-5. SQL Concepts Used
+5\. SQL Concepts Used
 
 * SELECT statements
 * WHERE conditions
