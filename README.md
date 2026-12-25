@@ -1,4 +1,4 @@
-# Sql-Data-Analysis-Project
+# E-Commerce Analytics (Target Brazil)
 Target Business Data Analysis using SQL &amp; BigQuery
 Brazilian E-Commerce Data Analysis | SQL Project
 
@@ -131,5 +131,5 @@ Author
 
 Mathiha Amreen M U
 
-Aspiring Data Analyst
+Data Engineer | Data Analyst
 SQL | Google BigQuery | Data Analysis
